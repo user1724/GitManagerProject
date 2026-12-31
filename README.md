@@ -20,8 +20,6 @@ py -3 -m PyInstaller --noconfirm --clean --workpath build --distpath . Git工程
 | `Git工程版本管理.ico` / `.png` | 程序图标 |
 | `Git工程版本管理.spec` / `version_info.txt` | PyInstaller 打包配置与 V1.1 版本信息 |
 | `开发提示词.md` | 项目维护与开发说明 |
-| `操作说明_导师.md` | 导师（管理员）单独操作说明 |
-| `操作说明_学生.md` | 学生（成员）单独操作说明 |
 
 ## 三、操作步骤
 
